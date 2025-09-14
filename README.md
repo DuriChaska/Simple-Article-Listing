@@ -2,12 +2,13 @@
 
 ---
 
-- Nombre: 
-- Número de Control:
+- Nombre:Kim Du Ri Carrillo Chávez
+- Número de Control:23150326
 
 ---
 
 ## 📌 Descripción
+Este proyecto consiste en desarrollar una página web usando HTML y CSS, que les muestra a los usuarios varios articulos los cuales estan compuestos por una imagen y un bloque de texto.
 
 
 
@@ -21,9 +22,9 @@
 ---
 
 ## 🔗 Enlace al proyecto
-Repositorio en GitHub: [Pega aquí tu enlace]  
-Deploy: [LINK](http://yomidev.github.io/newsletter/)
+Repositorio en GitHub: https://github.com/DuriChaska/Simple-Article-Listing
+Deploy: https://github.com/DuriChaska/Simple-Article-Listing
 ---
 
 ## 📝 Reflexión
-(Escribe aquí unas líneas sobre lo que aprendiste, las dificultades que tuviste y cómo las solucionaste)
+Este proyecto me ayudo a reforzar conceptos fundamentales de css como flexbox, lo que se me dificulto fue alinear correctamente los articulos y las imagenes en moviles y lo solucione probando diferentes valores de padding, margin y gap.
